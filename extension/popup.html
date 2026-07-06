@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body { font-family: -apple-system, "PingFang TC", sans-serif; width: 240px; padding: 14px; margin: 0; }
+    h3 { margin: 0 0 10px; font-size: 15px; }
+    .row { font-size: 13px; color: #444; margin: 4px 0; }
+    .ok { color: #2e7d32; }
+    .err { color: #c62828; }
+    button { width: 100%; margin-top: 12px; padding: 8px; border: none; border-radius: 6px;
+             background: #6a5cff; color: #fff; font-size: 14px; cursor: pointer; }
+    button:hover { background: #5a4de0; }
+  </style>
+</head>
+<body>
+  <h3>MyEdit 每日免費點數</h3>
+  <div class="row">上次領取日：<span id="date">—</span></div>
+  <div class="row">上次結果：<span id="result">—</span></div>
+  <div class="row">時間：<span id="time">—</span></div>
+  <button id="claim">立即領取</button>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "MyEdit 每日免費點數",
+  "version": "1.0",
+  "description": "每天自動到 MyEdit 領取免費點數（頭像選單 > 獲得免費點數）",
+  "permissions": ["alarms", "storage", "tabs"],
+  "host_permissions": ["https://myedit.online/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://myedit.online/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "MyEdit 每日免費點數"
+  }
+}

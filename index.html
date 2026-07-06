@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MyEdit 每日免費點數小幫手 — 安裝教學</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif;
+    background: #f4f5fb; color: #2b2b3a; line-height: 1.8;
+  }
+  .hero {
+    background: linear-gradient(135deg, #6a5cff 0%, #9b6bff 60%, #c98fff 100%);
+    color: #fff; text-align: center; padding: 56px 20px 48px;
+  }
+  .hero .emoji { font-size: 56px; }
+  .hero h1 { font-size: 30px; margin: 12px 0 8px; }
+  .hero p { font-size: 17px; opacity: .95; max-width: 560px; margin: 0 auto; }
+  .hero .badge {
+    display: inline-block; margin-top: 18px; background: rgba(255,255,255,.2);
+    border: 1px solid rgba(255,255,255,.5); border-radius: 999px;
+    padding: 6px 18px; font-size: 14px;
+  }
+  main { max-width: 720px; margin: -28px auto 60px; padding: 0 16px; }
+  .card {
+    background: #fff; border-radius: 16px; padding: 28px;
+    box-shadow: 0 4px 20px rgba(80,70,180,.08); margin-bottom: 22px;
+  }
+  .dl-card { text-align: center; }
+  .dl-btn {
+    display: inline-block; background: #6a5cff; color: #fff; text-decoration: none;
+    font-size: 20px; font-weight: 700; padding: 16px 44px; border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(106,92,255,.35); transition: transform .15s;
+  }
+  .dl-btn:hover { transform: translateY(-2px); background: #5a4de0; }
+  .dl-note { font-size: 13px; color: #888; margin-top: 10px; }
+  h2 { font-size: 22px; margin-bottom: 6px; }
+  .step { display: flex; gap: 18px; align-items: flex-start; }
+  .step-num {
+    flex: none; width: 44px; height: 44px; border-radius: 50%;
+    background: #6a5cff; color: #fff; font-size: 22px; font-weight: 800;
+    display: flex; align-items: center; justify-content: center; margin-top: 2px;
+  }
+  .step h3 { font-size: 19px; margin-bottom: 6px; }
+  .step p { font-size: 15.5px; color: #444; }
+  .tip {
+    background: #fff8e6; border-left: 4px solid #f5b942; border-radius: 8px;
+    padding: 10px 14px; font-size: 14px; margin-top: 10px; color: #6b5518;
+  }
+  .copybox {
+    display: flex; gap: 8px; margin-top: 10px; align-items: center;
+  }
+  .copybox code {
+    flex: 1; background: #f0f1f8; border: 1px dashed #b9b3f0; border-radius: 8px;
+    padding: 10px 14px; font-size: 16px; color: #4a3fd8; user-select: all;
+  }
+  .copybox button {
+    flex: none; background: #edeaff; color: #5a4de0; border: none; border-radius: 8px;
+    padding: 10px 16px; font-size: 14px; cursor: pointer; font-weight: 600;
+  }
+  .copybox button:hover { background: #ddd7ff; }
+  .mock {
+    margin-top: 12px; border: 1px solid #e3e3ee; border-radius: 10px;
+    padding: 14px 16px; background: #fafafe; font-size: 14px;
+  }
+  .toggle {
+    display: inline-flex; align-items: center; gap: 8px; font-weight: 600;
+  }
+  .toggle .track {
+    width: 40px; height: 22px; border-radius: 999px; background: #6a5cff; position: relative;
+  }
+  .toggle .track::after {
+    content: ""; position: absolute; right: 3px; top: 3px; width: 16px; height: 16px;
+    border-radius: 50%; background: #fff;
+  }
+  .mock-btn {
+    display: inline-block; border: 1px solid #c5c5d6; border-radius: 8px;
+    padding: 7px 14px; background: #fff; font-size: 14px; color: #333; font-weight: 600;
+  }
+  .ok-icon { color: #2e7d32; font-weight: 800; }
+  details {
+    border-bottom: 1px solid #ececf4; padding: 14px 4px;
+  }
+  details:last-child { border-bottom: none; }
+  summary { font-size: 16px; font-weight: 700; cursor: pointer; color: #3a3a55; }
+  details p { font-size: 15px; color: #555; margin-top: 8px; padding-left: 4px; }
+  footer { text-align: center; font-size: 13px; color: #999; padding-bottom: 40px; }
+  footer a { color: #6a5cff; }
+  @media (max-width: 480px) {
+    .step { flex-direction: column; gap: 8px; }
+    .hero h1 { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="emoji">🎁</div>
+  <h1>MyEdit 每日免費點數小幫手</h1>
+  <p>裝好之後，每天自動幫你到 MyEdit 網站按下「獲得免費點數」，一天 3 點自動入帳，再也不會忘記領！</p>
+  <div class="badge">Chrome 擴充功能 ‧ 免費 ‧ 安裝一次就好</div>
+</div>
+
+<main>
+
+  <div class="card dl-card">
+    <a class="dl-btn" href="myedit-free-credits.zip" download>⬇️ 下載安裝檔（zip）</a>
+    <div class="dl-note">檔案很小（約 6 KB），下載後請照著下面 5 個步驟操作</div>
+  </div>
+
+  <div class="card">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div>
+        <h3>解壓縮下載的檔案</h3>
+        <p>到「下載」資料夾找到 <b>myedit-free-credits.zip</b>：</p>
+        <p>🍎 <b>Mac</b>：點兩下 zip 檔，會出現一個 <b>myedit-free-credits</b> 資料夾<br>
+           🪟 <b>Windows</b>：在 zip 檔上按<b>右鍵 → 全部解壓縮</b></p>
+        <div class="tip">⚠️ 解壓出來的資料夾<b>以後都不能刪掉</b>（建議把它移到「文件」資料夾保存），刪掉擴充功能就會失效。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="step">
+      <div class="step-num">2</div>
+      <div>
+        <h3>打開 Chrome 的擴充功能頁面</h3>
+        <p>複製下面這串文字，貼到 Chrome 最上面的網址列，按 Enter：</p>
+        <div class="copybox">
+          <code id="exturl">chrome://extensions</code>
+          <button onclick="navigator.clipboard.writeText('chrome://extensions').then(()=>{this.textContent='已複製 ✓'})">複製</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="step">
+      <div class="step-num">3</div>
+      <div>
+        <h3>打開「開發人員模式」</h3>
+        <p>在擴充功能頁面的<b>右上角</b>，找到「開發人員模式」的開關，把它打開（變成藍色/紫色）。</p>
+        <div class="mock">
+          頁面右上角看起來像這樣：&nbsp;
+          <span class="toggle">開發人員模式 <span class="track"></span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="step">
+      <div class="step-num">4</div>
+      <div>
+        <h3>載入剛剛解壓縮的資料夾</h3>
+        <p>開關打開後，左上角會多出幾個按鈕。點 <span class="mock-btn">載入未封裝項目</span>，然後選擇步驟 1 解壓出來的 <b>myedit-free-credits</b> 資料夾。</p>
+        <div class="tip">💡 選「資料夾」本身就好，不用點進去選裡面的檔案。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="step">
+      <div class="step-num">5</div>
+      <div>
+        <h3>完成！確認一下有沒有成功</h3>
+        <p>列表出現「<b>MyEdit 每日免費點數</b>」就代表裝好了 🎉</p>
+        <p>裝好後它會<b>馬上試領一次</b>：Chrome 右上角的拼圖 🧩 圖示點開，找到這個擴充功能，圖示上出現<span class="ok-icon">綠色 ✓</span> 就是領到了。點一下圖示還可以看領取紀錄、或按「立即領取」。</p>
+        <div class="tip">📌 前提：你的 Chrome 要先登入過 MyEdit 帳號（去 <a href="https://myedit.online/tw/create?type=image" target="_blank">myedit.online</a> 登入一次即可）。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>常見問題</h2>
+    <details>
+      <summary>它什麼時候會自動領點數？</summary>
+      <p>每天早上 9 點，只要電腦有開著 Chrome，就會自動在背景開一個分頁去領，領完自動關閉。如果那時候 Chrome 沒開，下次打開 Chrome 時會自動補領。另外你自己逛 MyEdit 時，如果當天還沒領，它也會順手幫你領。</p>
+    </details>
+    <details>
+      <summary>圖示出現紅色「!」是什麼意思？</summary>
+      <p>代表這次沒領成功，最常見的原因是 MyEdit 帳號被登出了。到 <a href="https://myedit.online" target="_blank">myedit.online</a> 重新登入，再點擴充功能圖示按「立即領取」即可。</p>
+    </details>
+    <details>
+      <summary>Chrome 跳出「請停用以開發人員模式執行的擴充功能」警告？</summary>
+      <p>這是正常的。因為這個擴充功能不是從 Chrome 商店安裝的，Chrome 每次重開可能會提醒一次，按「保留」或關掉視窗就好，功能不受影響。</p>
+    </details>
+    <details>
+      <summary>這個擴充功能安全嗎？會不會偷我的資料？</summary>
+      <p>它只在 myedit.online 這個網站上運作，做的事情就是「幫你點那顆領點數的按鈕」，不會讀取其他網站、不會傳送任何資料出去。所有程式碼都公開在 <a href="https://github.com/limzijiang/myedit-free-credits" target="_blank">GitHub</a>，歡迎檢查。</p>
+    </details>
+    <details>
+      <summary>怎麼移除？</summary>
+      <p>回到 <code>chrome://extensions</code> 頁面，找到「MyEdit 每日免費點數」按「移除」即可。</p>
+    </details>
+  </div>
+
+</main>
+
+<footer>
+  原始碼公開於 <a href="https://github.com/limzijiang/myedit-free-credits" target="_blank">GitHub</a> ‧ 有問題請聯絡分享這個頁面給你的人 😊
+</footer>
+
+</body>
+</html>
